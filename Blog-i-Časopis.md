@@ -15,3 +15,4 @@
         global: true
     });` čime će odgovorajući `<script>` biti uvučen u stranicu. Ono što nikako nisam mogao da nateram da proradi je metoda `Paket.angularDepndecies()`. Workaround koji sam primenio je sledeći: 
 `angular.module('mean.article', ['ngFileUpload'])`. 
+* Nije odrađen public(angular) deo ni ža šta više. Zbog testiranja u nekim modelima je za tip obeležja upotrebljen String umesto reference.
