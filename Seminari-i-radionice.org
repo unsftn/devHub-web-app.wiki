@@ -1,19 +1,19 @@
-* SEMINAR (folder custom/seminars)
+** SEMINAR (folder custom/seminars)
 
-**  Kreiranje seminara (create.html):
+***   Kreiranje seminara (create.html):
     Omogućeno je dodavanje naziva seminara, datuma početka i kraja, biranja radionica i lokacija. Ostalo je da   se isplementira dodavanje kandidata i biranje učesnika iz liste kandidata.
     Datum početka i kraja je realizovan uz pomoć bootstrap-a, ali se nekad desi da se kalendari za biranje početka   i kraja preklapaju.
    Lokacija je za sada realizovana kao string, ali bi trebalo omogućiti korišćenje Google maps-a.
    Za kandidate je napravljena stranica za unos (apply.html), ali je potrebno omogućiti dodavanje kandidata uz korišćenje već realizovanog modela Osoba.
    
-** Prikaz seminara (list.html)
+***  Prikaz seminara (list.html)
     Svi seminari sa atributima se prikazuju u tabeli. Potrebno je omogućiti dodavanje odabranih učesnika i prikazivanje lokacije koja bi trebalo da se implementira preko Google maps-a. Omogućena je izmena i brisanje seminara i dodata opcija za prijavljivanje kandidata koja se redirektuje na formu za unos podataka o korisniku.
 
-* RADIONICA (folder custom/workshops)
+**  RADIONICA (folder custom/workshops)
 
-** Kreiranje radionica (create.html)
+*** Kreiranje radionica (create.html)
     Omogućeno je dodavanje naziva radionica, datuma početka i kraja, tehnologija i mentora.
     Dodavanje tehnologija i mentora je za sada odrađeno tako da se unose kao string, ali je svaku tehnologiju i mentora potrebno odvojiti zarezom da bi se lepo prikazalo u tabeli za prikaz. Mentora bi možda trebalo odraditi uz pomoć korišćenja već realizovanog modela Osoba i to prikazati na stranici za prikaz radionica.
     
-** Prikaz radionica (list.html)
+***  Prikaz radionica (list.html)
     Sve radionice sa atributima se prikazuju u tabeli. Omogućena je izmena radionica i njihovo brisanje.
