@@ -4,6 +4,8 @@ Cilj je bio omogućiti sledeće funkcionalnosti:
  - dodavanje, izmena, brisanje i pregled meetup-a
  - dodavanje, izmena, brisanje i pregled predavanja.
 
+### Implementirane funkcionalnosti
+
 Meetup i lectures pakete moguće je pronaći u projektu - unutar packages/custom foldera. Unutar oba foldera postoji public folder koji sadrži public i server foldere. Public folder odnosi se na frontend, a server folder na backend deo. 
 
 Od funkcionalnosti je implementirano dodavanje, izmena, brisanje i pregled meetup-a i predavanja.
@@ -11,6 +13,9 @@ Od funkcionalnosti je implementirano dodavanje, izmena, brisanje i pregled meetu
 - Klikom na stavku Dodaj predavanje i Dodaj meetup u liniji menija moguće je dodati novo predavanje ili meetup.
 
 Predavanje se sastoji od naziva, opisa, linka, ključnih reči, predavača i prihvaćeno ( odnosi se na to da li je dato predavanje prihvaćeno, tj. da li može da bude prezentovano na nekom meetup-u). Meetup se sastoji od naziva, datuma održavanja, lokacije, spiska predavanja koji su planirani za neki meetup i liste komentara. 
+
+
+Potrebno doraditi
 
 Validacija, autorizacija i autentifikacija nisu realizovane. Takođe su modeli pojednostavljeni. Ono što je potrebno promeniti i doraditi što se tiče:
 
